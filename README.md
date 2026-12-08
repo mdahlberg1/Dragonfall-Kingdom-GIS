@@ -10,7 +10,8 @@ Bandit threats based on proximity to roads
 Dragon threats based on eleveation
 Overall Threat Index
 
-# Authors: Alexander Funckes and Marie Dahlberg
+# Authors
+Alexander Funckes and Marie Dahlberg
 
 # Software
 RStudio
